@@ -75,4 +75,4 @@ Well-structured prompts help automate repetitive work and produce reliable AI re
 
 ## Author
 
-Created by Ashish
+Created by Sujit
